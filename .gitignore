@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+
+# IDE/editor files
+.vscode/
+
 # Distribution / packaging
 .Python
 build/
@@ -128,6 +132,7 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+*.env
 .env
 .venv
 env/
@@ -135,6 +140,8 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+bs_env/
 
 # Spyder project settings
 .spyderproject
